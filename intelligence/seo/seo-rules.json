@@ -1,0 +1,24 @@
+{
+  "$comment": "Where searchable words go on X. Search matches plain language; nobody here claims how X ranks results.",
+  "version": "1.0.0",
+  "principle": "Write the words a reader would type, as sentences a reader would enjoy. Keyword stuffing reads as spam and helps nobody.",
+  "placements": {
+    "first_line": "The topic in the reader's words, early enough to scan and to search.",
+    "bio": "The niche, the proof, and the searchable role words a stranger types.",
+    "display_name": "A name plus the topic, if the account is found by topic more than by name.",
+    "thread_posts": "Each post carries its own plain-language topic; chains surface post by post.",
+    "alt_text": "Describe the image in words; it serves readers first and search second.",
+    "community_and_space_titles": "The question or topic in the words members would search."
+  },
+  "keyword_rules": [
+    "Use audience.md keywords as vocabulary, not as a checklist to stuff.",
+    "One or two hashtags maximum, only tags readers browse or a series owns.",
+    "Names of tools, places and roles beat abstract nouns.",
+    "Never repeat a keyword to please a machine; readers can see it."
+  ],
+  "checks": [
+    "A stranger searching the topic would recognize this post as relevant",
+    "The searchable words read as natural sentences",
+    "Hashtags, if any, are tags a human would open"
+  ]
+}

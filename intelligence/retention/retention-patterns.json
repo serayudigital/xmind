@@ -1,0 +1,20 @@
+{
+  "$comment": "On X, retention is thread completion, bookmark-worthiness, and replies that keep a post alive. Devices that earn the next tap.",
+  "version": "1.0.0",
+  "principle": "Every post in a chain must earn the next one. A reader who stops mid-thread was promised something the chain stopped paying.",
+  "devices": {
+    "open_loop": "Name the result early, deliver the mechanism late, and close every loop you open.",
+    "escalation": "Each post raises the stakes or narrows the claim; none repeats the previous post in new words.",
+    "proof_post": "One post in the chain is evidence: your screenshot, your number, your worked example.",
+    "turn": "The post where the obvious answer fails. A chain without a turn reads as a list.",
+    "bookmark_post": "The summary, checklist or template post a reader saves. Say so plainly if it is built to be saved.",
+    "reply_bait_done_right": "A genuine question at the end that the author will actually answer in the replies."
+  },
+  "beat_rules": [
+    "First post: promise plus reason to continue, inside 280 characters.",
+    "No post in the chain is only a transition.",
+    "Number the posts only when order matters to the argument.",
+    "Final post: payoff restated, one ask, no new claims.",
+    "If a post works alone, it may deserve to be its own post instead."
+  ]
+}

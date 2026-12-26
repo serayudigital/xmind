@@ -1,0 +1,29 @@
+{
+  "$comment": "What kind of first line each X surface needs. Patterns, not templates to copy word for word.",
+  "version": "1.0.0",
+  "principle": "The first line is read between strangers' posts. It makes one promise, in the reader's words, with a concrete detail only this account could write.",
+  "by_surface": {
+    "post": "A claim, a cost, or a contradiction that fits one glance and survives being quoted alone.",
+    "thread": "The whole payoff named up front, with the reason to keep tapping: what the reader will be able to do at the end.",
+    "longform": "An essay opening: the tension, the stakes, and why this account is the one to resolve it.",
+    "quote": "A headline over somebody else's evidence: agree, extend, or correct, in one line.",
+    "reply": "The missing fact or the fair concession first. A reply hook earns the click on the avatar.",
+    "video": "The first frame plus the first spoken line say the same promise two ways.",
+    "space": "A title that names the question, the guests, and who should set a reminder.",
+    "poll": "A question whose options are already interesting before anyone votes."
+  },
+  "curiosity_types": [
+    "cost: what the mistake charged you",
+    "contradiction: the advice that failed in practice",
+    "number: your own figure, with its context",
+    "scene: the moment it became obvious",
+    "confession: the thing your niche will not say"
+  ],
+  "checks": [
+    "Understandable without the profile around it",
+    "Contains a concrete noun, name or number",
+    "Delivered inside the piece, early",
+    "Fair when quoted alone by an opponent",
+    "No greeting, announcement or 'thread below'"
+  ]
+}

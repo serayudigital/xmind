@@ -1,0 +1,27 @@
+{
+  "$comment": "What each X metric means, and the order to read them in. Your rows compared to each other; no published benchmark is claimed.",
+  "version": "1.0.0",
+  "principle": "Views say how far a post travelled. Replies, bookmarks, quotes and follows say what it was worth. Read worth before reach.",
+  "levers": {
+    "views": "Distribution. Useful as a denominator, misleading as a goal.",
+    "likes": "Cheap agreement. A like with no reply or bookmark is a nod, not a relationship.",
+    "replies": "Conversation. Replies from strangers in the niche are the strongest sign a post landed.",
+    "reposts": "Curation. Somebody spent their readers' trust on your post.",
+    "quotes": "Argument or endorsement with a headline attached. Read them; they are your positioning, reflected.",
+    "bookmarks": "Saved value. The metric of reference posts, checklists and threads worth re-reading.",
+    "profile_clicks": "Curiosity about the account behind the post. The bridge between a post and a follow.",
+    "follows": "The account-level result. Attribute carefully; one post rarely earns a follow alone.",
+    "link_clicks": "Intent leaving X. Judge offer posts by this and by what happened after the click."
+  },
+  "sample_rules": [
+    "Under ten posts in a format, describe, do not conclude.",
+    "Compare formats inside your own account, never against another account's numbers.",
+    "Record the first line with the numbers; the first line is usually the variable."
+  ],
+  "reading_order": [
+    "Replies and bookmarks per thousand views",
+    "Quotes and reposts per thousand views",
+    "Profile clicks and follows",
+    "Views, last, as context"
+  ]
+}

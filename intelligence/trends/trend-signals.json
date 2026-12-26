@@ -1,0 +1,23 @@
+{
+  "$comment": "What a trend is on X, how it decays, and the honest way to join one. Collected by hand, never scraped.",
+  "version": "1.0.0",
+  "principle": "X moves in hours. A trend is only worth joining while your angle is still news to your audience and true to your pillars.",
+  "trend_types": {
+    "breaking": "News and live events. Minutes matter, accuracy matters more, and being wrong is screenshot forever.",
+    "format": "A post shape everyone is copying this week. Join early with your own material or not at all.",
+    "topic": "A subject the niche is arguing about. Your position, with evidence, is the contribution.",
+    "meme": "A joke format. Only if the voice file says this account does jokes."
+  },
+  "signals_to_collect": [
+    "When you first saw it, and where (timeline, Community, List)",
+    "How many accounts in your niche have already posted their version",
+    "Whether your pillars give you a real angle or only a costume",
+    "What fact you can add that the timeline does not have yet"
+  ],
+  "ranking": "tools/trend_analyzer.py ranks collected trends by freshness, momentum, crowding and pillar fit from the rows you supply. It does not know what X will distribute.",
+  "refusals": [
+    "No trend-jacking tragedies or other people's bad days for reach.",
+    "No posting a take you do not hold because the topic is hot.",
+    "No invented algorithm claims to explain why a trend moved."
+  ]
+}

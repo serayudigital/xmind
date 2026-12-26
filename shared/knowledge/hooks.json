@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "note": "Hook formulas for X first lines, classified by tools/hookscore.py. Shapes to write from, never lines to copy.",
+  "rules": [
+    "One promise per first line",
+    "A concrete noun, name or number the user owns",
+    "Fair when quoted alone",
+    "No greeting, announcement or bait"
+  ],
+  "classify_order": [
+    "cost",
+    "contradiction",
+    "number",
+    "confession",
+    "scene",
+    "question",
+    "claim"
+  ],
+  "hooks": [
+    {
+      "id": "cost",
+      "pattern": "I paid <cost> to learn <lesson>.",
+      "example": "I paid for the formatting, not the work. Four hours a week of it.",
+      "surface": "post"
+    },
+    {
+      "id": "contradiction",
+      "pattern": "<Common advice> failed the first time I tried it on <real case>.",
+      "example": "Posting daily failed the first month I tried it on a client account.",
+      "surface": "post"
+    },
+    {
+      "id": "number",
+      "pattern": "<Your number> <things> taught me <lesson>.",
+      "example": "40 invoice templates taught me clients read one line.",
+      "surface": "thread"
+    },
+    {
+      "id": "confession",
+      "pattern": "I stopped <respected habit> and <result>.",
+      "example": "I stopped writing threads and my replies got better.",
+      "surface": "post"
+    },
+    {
+      "id": "scene",
+      "pattern": "<Specific moment>. That is when <realization>.",
+      "example": "The client read the invoice out loud. That is when I saw the clause.",
+      "surface": "post"
+    },
+    {
+      "id": "question",
+      "pattern": "What <specific thing> would <consequence>?",
+      "example": "What line on your invoice would embarrass you if a client read it closely?",
+      "surface": "post"
+    },
+    {
+      "id": "claim",
+      "pattern": "<Position> is wrong for <audience> because <reason>.",
+      "example": "Daily posting is wrong for consultants because buyers read replies, not volume.",
+      "surface": "post"
+    },
+    {
+      "id": "teardown",
+      "pattern": "I read <artifact> so you do not have to. <Finding>.",
+      "example": "I read the contract clause by clause. One line did all the damage.",
+      "surface": "thread"
+    },
+    {
+      "id": "before_after",
+      "pattern": "<Before> to <after>, without <expected cost>.",
+      "example": "Four hours of formatting to twenty minutes, without new software.",
+      "surface": "post"
+    },
+    {
+      "id": "warning",
+      "pattern": "If <situation>, check <specific thing> before <deadline>.",
+      "example": "If you invoice monthly, check the payment clause before the next cycle.",
+      "surface": "post"
+    }
+  ]
+}

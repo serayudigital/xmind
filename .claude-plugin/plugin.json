@@ -1,0 +1,24 @@
+{
+  "name": "xmind",
+  "description": "X intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for posts, threads and replies, a 280-character linter, Lists-based research, Communities and Spaces playbooks, and a quality control pipeline that runs before anything is published.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/xmind",
+  "repository": "https://github.com/serayudigital/xmind",
+  "license": "MIT",
+  "keywords": [
+    "x",
+    "twitter",
+    "posts",
+    "threads",
+    "replies",
+    "communities",
+    "spaces",
+    "scoring",
+    "brand",
+    "marketing"
+  ]
+}

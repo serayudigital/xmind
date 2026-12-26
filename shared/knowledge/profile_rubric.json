@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "total": 100,
+  "note": "Weighted checks for x-profile. Score the profile a stranger sees, not the one the owner imagines.",
+  "items": [
+    {
+      "id": "avatar",
+      "label": "Avatar recognizable at timeline size",
+      "weight": 10,
+      "check": "Face or mark is clear in a small circle and matches other surfaces."
+    },
+    {
+      "id": "display_name",
+      "label": "Display name searchable",
+      "weight": 10,
+      "check": "Name plus topic words a stranger would type, without keyword stuffing."
+    },
+    {
+      "id": "bio_promise",
+      "label": "Bio makes one promise",
+      "weight": 20,
+      "check": "Who it is for, what they get, and proof, inside the bio limit."
+    },
+    {
+      "id": "bio_proof",
+      "label": "Bio carries proof",
+      "weight": 15,
+      "check": "A credential, result or role the account can defend."
+    },
+    {
+      "id": "link",
+      "label": "Profile link earns the tap",
+      "weight": 10,
+      "check": "One link, and the first screen behind it matches the bio promise."
+    },
+    {
+      "id": "pinned",
+      "label": "Pinned post proves the bio",
+      "weight": 20,
+      "check": "The pinned post demonstrates the promise with evidence, not announcement."
+    },
+    {
+      "id": "replies_tab",
+      "label": "Replies tab worth reading",
+      "weight": 15,
+      "check": "Recent replies add evidence and voice; no filler, no dunks, no bait."
+    }
+  ]
+}

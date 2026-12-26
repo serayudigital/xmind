@@ -1,0 +1,297 @@
+{
+  "$comment": "Component weights for the seven XMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of how X will distribute the post or what views it will earn.",
+  "version": "1.0.0",
+  "scores": {
+    "hook": {
+      "label": "Hook Score",
+      "weight": 0.3,
+      "components": {
+        "promise": {
+          "label": "PROMISE",
+          "weight": 0.3,
+          "basis": "First line makes one clear promise a stranger understands in a fast timeline: who it is for, what changes, what it costs."
+        },
+        "specificity": {
+          "label": "SPECIFICITY",
+          "weight": 0.25,
+          "basis": "A number the user owns, a name, or a concrete noun. Abstract first lines score zero here."
+        },
+        "curiosity": {
+          "label": "CURIOSITY",
+          "weight": 0.2,
+          "basis": "A gap the reader wants closed, without hiding what the post is about."
+        },
+        "brevity": {
+          "label": "BREVITY",
+          "weight": 0.15,
+          "basis": "The first line fits one glance. On X the hook competes with the next post, not with a blank page."
+        },
+        "honesty": {
+          "label": "HONESTY",
+          "weight": 0.1,
+          "basis": "The post delivers the first line's promise, early enough that the stop feels paid."
+        }
+      },
+      "ceiling_rule": "The weakest component caps the score. A promise the post does not keep caps the hook score at 25, however stoppable it looks.",
+      "measured": "Not measured against platform data. The hook score is a checklist with weights: it kills vague first lines, it does not pick winners among good ones."
+    },
+    "content": {
+      "label": "Content Score",
+      "weight": 0.25,
+      "components": {
+        "value": {
+          "label": "VALUE",
+          "weight": 0.35,
+          "basis": "Does the reader learn or get something they could not get from the next post in the timeline?"
+        },
+        "clarity": {
+          "label": "CLARITY",
+          "weight": 0.3,
+          "basis": "One idea, plain words. Could a stranger repeat it back after one read?"
+        },
+        "originality": {
+          "label": "ORIGINALITY",
+          "weight": 0.2,
+          "basis": "A position, a specific experience, or a number that is not stock."
+        },
+        "density": {
+          "label": "DENSITY",
+          "weight": 0.15,
+          "basis": "Every character earns its place inside the limit. Filler is visible at 280 characters."
+        }
+      },
+      "ceiling_rule": "A draft with no concrete detail cannot score above 40, whatever else it does well."
+    },
+    "retention": {
+      "label": "Thread Score",
+      "weight": 0.15,
+      "components": {
+        "opening": {
+          "label": "OPENING",
+          "weight": 0.3,
+          "basis": "The first post confirms the hook and opens a loop. No greeting, no announcement, no 'a thread'."
+        },
+        "pacing": {
+          "label": "PACING",
+          "weight": 0.25,
+          "basis": "Each post in the chain adds a new fact, turn or example. A post that repeats the last one is where readers leave."
+        },
+        "open_loops": {
+          "label": "OPEN LOOPS",
+          "weight": 0.25,
+          "basis": "Something named early resolves later, and every loop does resolve before the final post."
+        },
+        "payoff": {
+          "label": "PAYOFF",
+          "weight": 0.2,
+          "basis": "The promised thing is delivered visibly, and the final post earns the bookmark or the follow."
+        }
+      },
+      "ceiling_rule": "An opening that spends its first line on greeting or announcement caps the thread score at 50."
+    },
+    "engagement": {
+      "label": "Engagement Score",
+      "weight": 0.1,
+      "components": {
+        "discussion": {
+          "label": "DISCUSSION",
+          "weight": 0.3,
+          "basis": "Is there a point of view somebody would argue with in the replies, fairly?"
+        },
+        "relevance": {
+          "label": "RELEVANCE",
+          "weight": 0.3,
+          "basis": "Does it speak to the stated audience, not to everyone on X?"
+        },
+        "interaction": {
+          "label": "INTERACTION",
+          "weight": 0.25,
+          "basis": "One primary ask, and it is the right ask for this post's job."
+        },
+        "shareability": {
+          "label": "QUOTABLE",
+          "weight": 0.15,
+          "basis": "Would somebody quote or repost this to say something about themselves?"
+        }
+      },
+      "ceiling_rule": "More than one primary ask caps engagement at 50. Two asks is the same as none."
+    },
+    "search": {
+      "label": "Discovery Score",
+      "weight": 0.08,
+      "components": {
+        "keyword": {
+          "label": "KEYWORD",
+          "weight": 0.35,
+          "basis": "Words a person would type into X search are present as plain language in the post."
+        },
+        "topic_relevance": {
+          "label": "TOPIC RELEVANCE",
+          "weight": 0.3,
+          "basis": "Does the post actually answer what the searcher typed?"
+        },
+        "discoverability": {
+          "label": "DISCOVERABILITY",
+          "weight": 0.2,
+          "basis": "Search terms appear early, in the first line where a scanning reader sees them too."
+        },
+        "naturalness": {
+          "label": "NATURALNESS",
+          "weight": 0.15,
+          "basis": "At most one or two hashtags a reader would browse. A hashtag wall is a penalty, not a boost."
+        }
+      },
+      "ceiling_rule": "More than two hashtags does not raise the discovery score. It caps it at 40."
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.07,
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.35,
+          "basis": "Matches the voice profile: pace, contractions, register, words used and avoided."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.25,
+          "basis": "Sounds like the same account as the last five posts and replies."
+        },
+        "positioning": {
+          "label": "POSITIONING",
+          "weight": 0.25,
+          "basis": "Reinforces the stated position rather than drifting with the day's trend."
+        },
+        "claims_safety": {
+          "label": "CLAIMS SAFETY",
+          "weight": 0.15,
+          "basis": "No claim outside the allowed set. No fabricated number."
+        }
+      },
+      "ceiling_rule": "A prohibited claim scores the brand dimension 0. A never-say word caps it at 40. An unfilled placeholder caps it at 30. Each also trips a FAIL override, so the tool exits non-zero."
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.05,
+      "components": {
+        "cta": {
+          "label": "CTA",
+          "weight": 0.35,
+          "basis": "One clear next step that matches the post's job."
+        },
+        "intent": {
+          "label": "INTENT",
+          "weight": 0.3,
+          "basis": "The audience is in a deciding frame, not only a scrolling frame."
+        },
+        "audience_fit": {
+          "label": "AUDIENCE FIT",
+          "weight": 0.2,
+          "basis": "The ask suits this specific segment, at this account size."
+        },
+        "path": {
+          "label": "PATH",
+          "weight": 0.15,
+          "basis": "The next step is frictionless: profile link, pinned post, or a reply, named plainly."
+        }
+      },
+      "ceiling_rule": "A post with no ask cannot score above 30 on conversion."
+    }
+  },
+  "overrides": [
+    {
+      "id": "unfilled-placeholder",
+      "applies_to": [
+        "brand",
+        "content"
+      ],
+      "when": "The draft still contains a {{placeholder}} the user has not supplied.",
+      "effect": "FAIL",
+      "message": "Unfilled placeholder. Ask the user for the real value, or cut the sentence."
+    },
+    {
+      "id": "no-fabricated-metrics",
+      "applies_to": [
+        "brand",
+        "content"
+      ],
+      "when": "A number, outcome, client or name appears that the user has not supplied.",
+      "effect": "FAIL",
+      "message": "Fabricated metric. Replace with {{your number}} and flag it. The script cannot detect this; the model reports it."
+    },
+    {
+      "id": "prohibited-claim",
+      "applies_to": [
+        "brand",
+        "conversion"
+      ],
+      "when": "A phrase from prohibited-claims.md appears in the draft.",
+      "effect": "FAIL",
+      "message": "Claim is outside the approved set. Remove it."
+    },
+    {
+      "id": "off-voice",
+      "applies_to": [
+        "brand"
+      ],
+      "when": "The draft uses a word listed under 'Words I would never say out loud'.",
+      "effect": "FAIL",
+      "message": "Word is off-limits for this brand."
+    },
+    {
+      "id": "over-character-limit",
+      "applies_to": [
+        "content",
+        "hook"
+      ],
+      "when": "A standard post, reply or quote line runs past 280 weighted characters.",
+      "effect": "FAIL",
+      "message": "Over the 280-character limit. Cut, or move it to a thread or a Premium long-form post."
+    },
+    {
+      "id": "greeting-opener",
+      "applies_to": [
+        "retention",
+        "hook"
+      ],
+      "when": "The first line greets or announces instead of starting the post.",
+      "effect": "WARN",
+      "message": "Start at the payoff's doorstep. Cut the greeting."
+    },
+    {
+      "id": "hashtag-stuffing",
+      "applies_to": [
+        "search"
+      ],
+      "when": "The post carries more than two hashtags.",
+      "effect": "WARN",
+      "message": "One series tag at most, in the reader's words. Cut the wall."
+    }
+  ],
+  "verdicts": {
+    "STRONG": {
+      "min": 75,
+      "note": "Ready to publish."
+    },
+    "SOLID": {
+      "min": 60,
+      "note": "Usable. Fix the weakest component if there is time."
+    },
+    "REVISE": {
+      "min": 40,
+      "note": "Rewrite the weakest component before publishing."
+    },
+    "WEAK": {
+      "min": 0,
+      "note": "Do not publish yet. Start from the weakest component."
+    }
+  },
+  "output_contract": [
+    "Overall score per dimension.",
+    "Score and detail for every component.",
+    "The weakest component, named.",
+    "A concrete fix for the weakest component.",
+    "A revised version of that component, not the whole draft.",
+    "Any FAIL overrides, listed separately."
+  ]
+}
